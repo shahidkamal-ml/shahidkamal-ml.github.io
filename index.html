@@ -348,8 +348,8 @@
                     <p class="org"><a href="https://checkitanalytics.com" target="_blank" rel="noopener">Checkit Analytics</a> · San Diego, California, USA</p>
                     <ul class="out">
                         <li>Fine-tuned the open-weight Qwen3-4B model and deployed it as the company's in-house backbone LLM, replacing paid external LLM APIs and eliminating those costs.</li>
-                        <li>Built LLM-based RAG pipelines for financial question answering and analytics, grounded in retrieved financial data.</li>
-                        <li>Created Rumor Check, a misinformation detection app using LLM-as-Judge evaluation, deployed on AWS.</li>
+                        <li>Built the earnings-call and SEC-filing RAG chatbot in Checkit's Smart News app: transcripts and filings embedded into pgvector on AWS RDS, so each answer is grounded in retrieved passages.</li>
+                        <li>Created Rumor Check, which verifies market rumors by dual-LLM cross-validation (Perplexity and Gemini), with earnings-call evidence to break ties; deployed on AWS.</li>
                     </ul>
                 </div>
             </li>
