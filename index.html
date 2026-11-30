@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/site.css?v=202611301600">
+    <link rel="stylesheet" href="assets/site.css?v=202611301900">
 
     <script type="application/ld+json">
     {
@@ -67,7 +67,7 @@
         <nav aria-label="Sections">
             <ul>
                 <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Research</a></li>
+                <li><a href="#projects">Work</a></li>
                 <li><a href="#publications">Publications</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -111,15 +111,15 @@
             </li>
             <li>
                 <div class="row"><h3>Checkit Analytics <span>AI Engineer Intern</span></h3><p class="when">Jan 2026 – Aug 2026</p></div>
-                <p>Fine-tuned Qwen3-4B and deployed it as the company's in-house backbone LLM, replacing paid APIs; built a RAG chatbot over earnings calls and SEC filings.</p>
+                <p>Fine-tuned Qwen3-4B and deployed it as the company's in-house backbone LLM, replacing paid APIs; built a RAG chatbot over earnings calls and SEC filings, and Rumor Check, which verifies market rumors by cross-validating two LLMs.</p>
             </li>
             <li>
                 <div class="row"><h3>Centre of Advanced Research in Electrified Transportation, Aligarh <span>Research Intern</span></h3><p class="when">Dec 2022 – Feb 2023</p></div>
-                <p>Machine learning for an EV battery management system: charging efficiency up 7%, energy lost during charging down 10%.</p>
+                <p>Random Forest and LSTM models for an EV battery management system: charging efficiency up 7%, energy lost during charging down 10%.</p>
             </li>
             <li>
                 <div class="row"><h3>Indian Institute of Information Technology, Allahabad <span>Research Intern</span></h3><p class="when">Jun 2022 – Jul 2022</p></div>
-                <p>Dynamic routing in capsule networks; designed inception_efficientcaps, a hybrid Inception and EfficientCaps architecture.</p>
+                <p>Researched dynamic routing in capsule networks, presented the findings at a research seminar, and designed inception_efficientcaps, a hybrid Inception and EfficientCaps architecture.</p>
             </li>
         </ol>
     </div>
@@ -127,23 +127,58 @@
 
 <section class="sec" id="projects" aria-labelledby="h-work">
     <div class="wrap">
-        <h2 id="h-work">Research and projects</h2>
-        <ol class="entries">
-            <li id="beyond">
-                <div class="row"><h3>BEYOND <span>ACLab, CVPR 2027 submission</span></h3><p class="when">Jul 2026 – Nov 2026</p></div>
-                <p>A multimodal dataset and benchmark for seven layers of human-interaction understanding beyond action recognition, such as anticipating, noticing and correcting mistakes in two-person tasks. I assembled the egocentric and exocentric capture setup, recorded 86 two-person sessions, and developed the benchmark and evaluation pipeline for 4 tasks and 12 models.</p>
+        <h2 id="h-work">Selected work</h2>
+        <ul class="cards">
+            <li class="card" id="beyond">
+                <div class="media note">
+                    <p class="note-k">Under review · CVPR 2027</p>
+                    <ol class="chain" aria-label="The seven layers of interaction">
+                        <li>Intention evidence</li><li>Motor activity</li><li>Physical interaction</li><li>Object-state change</li><li>Procedural outcome</li><li>Feedback</li><li>Correction</li>
+                    </ol>
+                </div>
+                <h3>BEYOND <span>ACLab, Northeastern · <span class="nw">Jul 2026 – Nov 2026</span></span></h3>
+                <p>A multimodal dataset and benchmark for seven layers of human-interaction understanding beyond action recognition, such as anticipating, noticing and correcting mistakes in two-person tasks.</p>
+                <p>I assembled the egocentric and exocentric capture setup, recorded 86 two-person sessions, deployed the auditing server behind 31,126 audited annotations, and developed the benchmark and evaluation pipeline for 4 tasks and 12 models.</p>
             </li>
-            <li id="motionblind">
-                <div class="row"><h3>MotionBlind <span>ACLab, arXiv preprint</span></h3><p class="when">Jul 2026 – Sep 2026</p></div>
+            <li class="card" id="motionblind">
+                <div class="media anchor-bottom" data-lazy>
+                    <picture>
+                        <source type="image/webp" data-srcset="Images/opt/motionblind-480.webp 480w, Images/opt/motionblind-896.webp 896w" sizes="(min-width: 1800px) 540px, (min-width: 1100px) 480px, (min-width: 760px) calc(50vw - 48px), calc(100vw - 40px)">
+                        <img data-src="Images/opt/motionblind-480.jpg" data-srcset="Images/opt/motionblind-480.jpg 480w, Images/opt/motionblind-896.jpg 896w" sizes="(min-width: 1800px) 540px, (min-width: 1100px) 480px, (min-width: 760px) calc(50vw - 48px), calc(100vw - 40px)" alt="A grid of short self-recorded MotionBlind clips, labelled 82 clips and 240 questions" width="896" height="684" decoding="async">
+                    </picture>
+                    <video data-src="Images/motionblind-preview.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+                    <button type="button" class="media-btn" hidden>Pause preview</button>
+                </div>
+                <h3>MotionBlind <span>ACLab, Northeastern · <span class="nw">Jul 2026 – Sep 2026</span></span></h3>
                 <p>A contrastive benchmark of 82 self-recorded clips and 240 questions that differ only in speed, magnitude or direction. Across 170+ configurations of 8 video-language models, open models sit at the 6.25% chance floor on motion, despite 58–70% on standard video QA.</p>
                 <p class="links"><a href="https://arxiv.org/abs/2609.09528" target="_blank" rel="noopener">Paper</a><a href="https://ostadabbas.github.io/motionblind.github.io/" target="_blank" rel="noopener">Project page</a><a href="https://github.com/ostadabbas/MotionBlind" target="_blank" rel="noopener">Code</a></p>
             </li>
-            <li id="lablens">
-                <div class="row"><h3>Lab Lens <span>Northeastern, healthcare AI and MLOps project</span></h3><p class="when">Sep 2025 – Dec 2025</p></div>
-                <p>A platform built on 5,000+ MIMIC-III discharge summaries that helps patients understand their results, with RAG answers that cite their sources. Deployed to Google Cloud Run with CI/CD, automatic rollback, drift monitoring and bias checks.</p>
+            <li class="card" id="lablens">
+                <div class="media" data-lazy>
+                    <picture>
+                        <source type="image/webp" data-srcset="Images/opt/lablens-480.webp 480w, Images/opt/lablens-960.webp 960w, Images/opt/lablens-1440.webp 1440w" sizes="(min-width: 1800px) 540px, (min-width: 1100px) 480px, (min-width: 760px) calc(50vw - 48px), calc(100vw - 40px)">
+                        <img data-src="Images/opt/lablens-960.jpg" data-srcset="Images/opt/lablens-480.jpg 480w, Images/opt/lablens-960.jpg 960w, Images/opt/lablens-1440.jpg 1440w" sizes="(min-width: 1800px) 540px, (min-width: 1100px) 480px, (min-width: 760px) calc(50vw - 48px), calc(100vw - 40px)" alt="The Lab Lens web app: a chat assistant that explains medical lab reports in plain language" width="960" height="586" decoding="async">
+                    </picture>
+                    <a class="media-play" href="https://www.youtube.com/watch?v=twwCCbw_7LU" target="_blank" rel="noopener" data-yt="twwCCbw_7LU" data-title="Lab Lens demo video">Play demo</a>
+                </div>
+                <h3>Lab Lens <span>Northeastern, healthcare AI and MLOps · <span class="nw">Sep 2025 – Dec 2025</span></span></h3>
+                <p>A platform built on 5,000+ MIMIC-III discharge summaries that helps patients understand their results, with RAG answers that cite their sources; a single-patient mode cut memory from 2–4 GB to under 100 MB. Deployed to Google Cloud Run with CI/CD, automatic rollback, drift monitoring and bias checks.</p>
                 <p class="links"><a href="https://github.com/shahidkamal-ml/lab-lens" target="_blank" rel="noopener">Code</a><a href="https://www.youtube.com/watch?v=twwCCbw_7LU" target="_blank" rel="noopener">Demo video</a></p>
             </li>
-        </ol>
+            <li class="card" id="covid-cxr">
+                <div class="media on-white" data-lazy>
+                    <picture>
+                        <source type="image/webp" data-srcset="Images/opt/cxr-2024-480.webp 480w, Images/opt/cxr-2024-896.webp 896w" sizes="(min-width: 1800px) 540px, (min-width: 1100px) 480px, (min-width: 760px) calc(50vw - 48px), calc(100vw - 40px)">
+                        <img data-src="Images/opt/cxr-2024-480.jpg" data-srcset="Images/opt/cxr-2024-480.jpg 480w, Images/opt/cxr-2024-896.jpg 896w" sizes="(min-width: 1800px) 540px, (min-width: 1100px) 480px, (min-width: 760px) calc(50vw - 48px), calc(100vw - 40px)" alt="Example chest X-rays from the COVID-19, non-COVID and normal classes" width="896" height="684" decoding="async">
+                    </picture>
+                    <video data-src="Images/edge-devices-covid-cxr-2024-preview.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+                    <button type="button" class="media-btn" hidden>Pause preview</button>
+                </div>
+                <h3>COVID-19 chest X-ray detection <span>Medical imaging research · <span class="nw">2023 – 2024</span></span></h3>
+                <p>A custom CNN that classifies COVID-19 from chest X-rays with 97.2% accuracy, compressed for deployment on edge devices. Published as two peer-reviewed papers.</p>
+                <p class="links"><a href="Publications/edge-devices-covid-cxr-2024.pdf" target="_blank" rel="noopener">2024 paper</a><a href="Publications/comparative-analysis-covid-cxr-2023.pdf" target="_blank" rel="noopener">2023 paper</a></p>
+            </li>
+        </ul>
     </div>
 </section>
 
@@ -152,20 +187,31 @@
         <h2 id="h-pubs">Publications</h2>
         <ol class="entries pubs">
             <li>
-                <h3>BEYOND: A Dataset for Seven Layers of Human Interaction Understanding beyond Action Recognition</h3>
-                <p>B. Galoaa, O. Fritsche, <b>S. Kamal</b>, et al. Under review at CVPR 2027.</p>
+                <div>
+                    <h3>BEYOND: A Dataset for Seven Layers of Human Interaction Understanding beyond Action Recognition</h3>
+                    <p>B. Galoaa, O. Fritsche, <b>S. Kamal</b>, et al. Under review at CVPR 2027.</p>
+                </div>
             </li>
             <li>
-                <h3><a href="https://arxiv.org/abs/2609.09528" target="_blank" rel="noopener">MotionBlind: Probing the Illusion of Motion Understanding in Video-LLMs</a></h3>
-                <p>D. Bhatia, B. Galoaa, O. Fritsche, <b>S. Kamal</b>, et al. arXiv:2609.09528, 2026.</p>
+                <div>
+                    <h3><a href="https://arxiv.org/abs/2609.09528" target="_blank" rel="noopener">MotionBlind: Probing the Illusion of Motion Understanding in Video-LLMs</a></h3>
+                    <p>D. Bhatia, B. Galoaa, O. Fritsche, <b>S. Kamal</b>, et al. arXiv:2609.09528, 2026.</p>
+                </div>
+                <picture class="thumb"><source type="image/webp" srcset="Images/opt/motionblind-320.webp 320w, Images/opt/motionblind-480.webp 480w" sizes="112px"><img src="Images/opt/motionblind-320.jpg" srcset="Images/opt/motionblind-320.jpg 320w, Images/opt/motionblind-480.jpg 480w" sizes="112px" alt="" width="320" height="244" loading="lazy" decoding="async"></picture>
             </li>
             <li>
-                <h3><a href="Publications/edge-devices-covid-cxr-2024.pdf" target="_blank" rel="noopener">Deep Learning Model for Edge Devices for COVID-19 Detection from CXR Images</a></h3>
-                <p>U. Farooq, <b>S. Kamal</b>, M. Sarfraz. ICBSII, 2024.</p>
+                <div>
+                    <h3><a href="Publications/edge-devices-covid-cxr-2024.pdf" target="_blank" rel="noopener">Deep Learning Model for Edge Devices for COVID-19 Detection from CXR Images</a></h3>
+                    <p>U. Farooq, <b>S. Kamal</b>, M. Sarfraz. ICBSII, 2024.</p>
+                </div>
+                <picture class="thumb"><source type="image/webp" srcset="Images/opt/cxr-2024-320.webp 320w, Images/opt/cxr-2024-480.webp 480w" sizes="112px"><img src="Images/opt/cxr-2024-320.jpg" srcset="Images/opt/cxr-2024-320.jpg 320w, Images/opt/cxr-2024-480.jpg 480w" sizes="112px" alt="" width="320" height="244" loading="lazy" decoding="async"></picture>
             </li>
             <li>
-                <h3><a href="Publications/comparative-analysis-covid-cxr-2023.pdf" target="_blank" rel="noopener">Comparative Analysis of Deep Learning Techniques for Fast Detection of COVID-19 Using CXR Images</a></h3>
-                <p><b>S. Kamal</b>, M. Sarfraz, et al. Taylor &amp; Francis / CRC Press, 2023.</p>
+                <div>
+                    <h3><a href="Publications/comparative-analysis-covid-cxr-2023.pdf" target="_blank" rel="noopener">Comparative Analysis of Deep Learning Techniques for Fast Detection of COVID-19 Using CXR Images</a></h3>
+                    <p><b>S. Kamal</b>, M. Sarfraz, et al. Taylor &amp; Francis / CRC Press, 2023.</p>
+                </div>
+                <picture class="thumb"><source type="image/webp" srcset="Images/opt/cxr-2023-320.webp 320w, Images/opt/cxr-2023-480.webp 480w" sizes="112px"><img src="Images/opt/cxr-2023-320.jpg" srcset="Images/opt/cxr-2023-320.jpg 320w, Images/opt/cxr-2023-480.jpg 480w" sizes="112px" alt="" width="320" height="244" loading="lazy" decoding="async"></picture>
             </li>
         </ol>
     </div>
@@ -199,7 +245,7 @@
     </div>
 </footer>
 
-<script src="assets/site.js?v=202611301600" defer></script>
+<script src="assets/site.js?v=202611301900" defer></script>
 <script src="assets/chat.js?v=202611301600" defer data-endpoint="https://sk-mark-i.sk-mark-i.workers.dev/chat"></script>
 </body>
 </html>

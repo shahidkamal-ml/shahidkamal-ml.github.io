@@ -14,7 +14,7 @@ Personal portfolio website showcasing my work in machine learning, computer visi
 
 - **Intro** — who I am, what I'm looking for, and links (resume, email, LinkedIn, GitHub, Scholar)
 - **Experience** — research and industry roles
-- **Research and projects** — BEYOND, MotionBlind, Lab Lens
+- **Selected work** — BEYOND, MotionBlind, Lab Lens and COVID-19 CXR as media cards (preview loops, click-to-play demo)
 - **Publications** — papers
 - **Education** and **Contact**
 - **Writing** — technical posts, linked from the footer (`blog/`)
@@ -25,7 +25,7 @@ Personal portfolio website showcasing my work in machine learning, computer visi
 - `blog/` — the writing index and posts
 - `privacy.html` — privacy policy for the site assistant
 - `assets/site.css` — one stylesheet for every page (light and dark)
-- `assets/site.js` — opens links in the same tab on touch devices
+- `assets/site.js` — same-tab links on touch devices, lazy media, previews that play only on screen, click-to-play demo
 - `assets/chat.js` — the site assistant, Shahid's PA
 - `Images/`, `Publications/`, `Resume/`, `Docs/` — static files
 
