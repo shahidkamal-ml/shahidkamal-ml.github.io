@@ -39,7 +39,8 @@
     launch.type = 'button';
     launch.setAttribute('aria-expanded', 'false');
     launch.setAttribute('aria-controls', 'skm-panel');
-    launch.innerHTML = '<svg class="skm-ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" stroke-dasharray="4 5 22 5"/><circle cx="20" cy="20" r="11" stroke-dasharray="1.5 3.5" opacity=".7"/><circle cx="20" cy="20" r="4" class="skm-core"/></svg>' +
+    // A quiet, static launcher: a plain speech-bubble outline and a label (the label is visually hidden on phones).
+    launch.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4.5h12a1.5 1.5 0 0 1 1.5 1.5v7a1.5 1.5 0 0 1-1.5 1.5H9l-3.5 3v-3H4A1.5 1.5 0 0 1 2.5 13V6A1.5 1.5 0 0 1 4 4.5z"/></svg>' +
         '<span class="skm-launch-t">Ask Shahid’s PA</span>';
     launch.setAttribute('aria-label', 'Ask Shahid’s PA, an AI assistant about Shahid');
 
@@ -50,8 +51,6 @@
     panel.hidden = true;
 
     var head = el('header', 'skm-head');
-    var dot = el('span', 'skm-dot');
-    dot.setAttribute('aria-hidden', 'true');
     var titles = el('div', 'skm-titles');
     var h = el('h2', 'skm-title', 'Shahid’s PA');
     h.id = 'skm-title';
@@ -60,7 +59,6 @@
     var close = el('button', 'skm-x', '×');
     close.type = 'button';
     close.setAttribute('aria-label', 'Close the assistant');
-    head.appendChild(dot);
     head.appendChild(titles);
     head.appendChild(close);
 

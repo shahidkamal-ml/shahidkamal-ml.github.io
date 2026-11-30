@@ -7,8 +7,8 @@
     <meta name="description" content="Shahid Kamal is an ML / AI engineer and researcher: MS ECE at Northeastern University (graduating Dec 2026), video-understanding research at ACLab, and production LLM work at Checkit Analytics. Open to full-time ML, AI and computer-vision roles.">
     <meta name="author" content="Shahid Kamal">
     <link rel="canonical" href="https://shahidkamal.dev/">
-    <meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0c0e11" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#131416" media="(prefers-color-scheme: dark)">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Shahid Kamal">
@@ -27,8 +27,8 @@
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315171c'/%3E%3Ccircle cx='7' cy='21' r='2.6' fill='%234a9dff' opacity='.35'/%3E%3Ccircle cx='14' cy='13' r='3' fill='%234a9dff' opacity='.65'/%3E%3Ccircle cx='23' cy='11' r='4.2' fill='%234a9dff'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/site.css?v=202611212030">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/site.css?v=202611301600">
 
     <script type="application/ld+json">
     {
@@ -60,482 +60,146 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="tape" aria-hidden="true"></div>
 
-<header class="top">
-    <div class="wrap top-in">
-        <a class="brand" href="#top" aria-label="Shahid Kamal, back to top">
-            <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--ink)"/><circle cx="7" cy="21" r="2.6" fill="var(--a)" opacity=".4"/><circle cx="14" cy="13" r="3" fill="var(--a)" opacity=".7"/><circle cx="23" cy="11" r="4.2" fill="var(--a)"/></svg>
-            <span class="brand-name">Shahid Kamal</span>
-        </a>
+<header class="site-head">
+    <div class="wrap">
+        <a class="brand" href="#top">Shahid Kamal</a>
         <nav aria-label="Sections">
             <ul>
-                <li><a href="#projects">Work</a></li>
                 <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Research</a></li>
                 <li><a href="#publications">Publications</a></li>
-                <li><a href="#blog">Writing</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
-        <a class="btn btn-primary" href="Resume/Shahid-Kamal-Resume.pdf" target="_blank" rel="noopener" data-pdf>Resume</a>
     </div>
 </header>
 
 <main id="main">
 
-<!-- ================= HERO ================= -->
 <section class="hero" id="top" aria-labelledby="name">
-    <canvas class="flow" id="flow" aria-hidden="true"></canvas>
     <div class="wrap">
-        <div class="hero-grid">
+        <div class="who">
+            <picture>
+                <source type="image/webp" srcset="Images/opt/avatar-144.webp 144w, Images/opt/avatar-216.webp 216w" sizes="72px">
+                <img class="avatar" src="Images/opt/avatar-144.jpg" srcset="Images/opt/avatar-144.jpg 144w, Images/opt/avatar-216.jpg 216w" sizes="72px" alt="Portrait of Shahid Kamal" width="144" height="144" decoding="async">
+            </picture>
             <div>
-                <div class="who">
-                    <div class="det"><span class="det-tag" aria-hidden="true">person</span><picture><source type="image/webp" srcset="Images/opt/avatar-96.webp 96w, Images/opt/avatar-144.webp 144w, Images/opt/avatar-216.webp 216w, Images/opt/avatar-288.webp 288w" sizes="(max-width: 720px) 48px, 68px"><img src="Images/opt/avatar-144.jpg" srcset="Images/opt/avatar-96.jpg 96w, Images/opt/avatar-144.jpg 144w, Images/opt/avatar-216.jpg 216w, Images/opt/avatar-288.jpg 288w" sizes="(max-width: 720px) 48px, 68px" alt="Portrait of Shahid Kamal" width="288" height="288" decoding="async"></picture></div>
-                    <p class="status"><b><span class="dot" aria-hidden="true"></span>Open to full-time ML / AI / computer-vision roles</b>Boston, MA</p>
-                </div>
                 <h1 id="name">Shahid Kamal</h1>
-                <p class="lead">ML / AI Engineer &amp; Researcher. I work on <em>video understanding</em>, and I've shipped LLM systems to production.</p>
-                <dl class="facts">
-                    <div><dt>Now</dt><dd>MS ECE (Computer Vision and Machine Learning), Northeastern University, <strong>graduating Dec 2026</strong></dd></div>
-                    <div><dt>Research</dt><dd>Video understanding at <a href="https://ostadabbas.sites.northeastern.edu" target="_blank" rel="noopener">ACLab</a> with Prof. Sarah Ostadabbas</dd></div>
-                </dl>
-                <div class="cta">
-                    <a class="btn btn-primary" href="Resume/Shahid-Kamal-Resume.pdf" target="_blank" rel="noopener" data-pdf>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
-                        Resume (PDF)
-                    </a>
-                    <a class="btn btn-book" href="mailto:contact@shahidkamal.dev?subject=Meeting%20with%20Shahid" data-skm-book><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12" rx="2"/><path d="M3 8.5h14M7 2.5v4M13 2.5v4"/></svg>Book a meeting</a>
-                    <a class="btn" href="mailto:contact@shahidkamal.dev">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-                        Email
-                    </a>
-                    <a class="btn" href="https://github.com/shahidkamal-ml" target="_blank" rel="noopener">GitHub</a>
-                    <a class="btn" href="https://www.linkedin.com/in/shahidkamal-ml" target="_blank" rel="noopener">LinkedIn</a>
-                    <a class="btn" href="https://scholar.google.com/citations?user=z_ZZoiwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-                </div>
+                <p class="title">ML / AI Engineer &amp; Researcher</p>
             </div>
-
-            <figure class="pair" aria-labelledby="pairCap">
-                <div class="pair-head">
-                    <span class="pair-title">Same scene, different motion</span>
-                    <div class="seg" role="group" aria-label="What differs between the two clips">
-                        <button type="button" data-mode="speed" aria-pressed="true">Speed</button>
-                        <button type="button" data-mode="magnitude" aria-pressed="false">Magnitude</button>
-                        <button type="button" data-mode="direction" aria-pressed="false">Direction</button>
-                    </div>
-                    <button type="button" class="ghost-btn" id="pairToggle">Pause</button>
-                </div>
-                <div class="pair-stage" id="pairStage"></div>
-                <p class="pair-q"><span>Q&nbsp;</span><span id="pairQ" style="color:inherit" aria-live="polite">Which clip is faster?</span></p>
-                <figcaption id="pairCap">
-                    This is the idea behind <a href="#motionblind">MotionBlind</a>: pairs of clips that differ only in speed, magnitude or direction. Open video-language models answer at the <strong>6.25% chance floor</strong> on motion, despite 58–70% on standard video QA.
-                    <small>Illustration of the idea, not benchmark footage.</small>
-                </figcaption>
-            </figure>
         </div>
-
-        <ul class="proof" aria-label="Highlights">
-            <li><a href="#beyond">
-                <span class="k">CVPR 2027 submission</span>
-                <span class="t">BEYOND</span>
-                <span class="d">Multimodal human-interaction dataset and benchmark: 86 two-person sessions, 12 models evaluated.</span>
-            </a></li>
-            <li><a href="#motionblind">
-                <span class="k">arXiv:2609.09528</span>
-                <span class="t">MotionBlind</span>
-                <span class="d">Benchmark showing video-LLMs sit at chance on motion: 8 models, 170+ configurations.</span>
-            </a></li>
-            <li><a href="#experience">
-                <span class="k">Checkit Analytics</span>
-                <span class="t">Production LLMs</span>
-                <span class="d">Fine-tuned Qwen3-4B and deployed it as the in-house backbone LLM, replacing paid APIs.</span>
-            </a></li>
+        <p class="lead">I work on video understanding, and I've shipped LLM systems to production.</p>
+        <p>I'm an MS ECE student at Northeastern University in Boston, graduating in Dec 2026, and open to full-time ML, AI and computer-vision roles.</p>
+        <ul class="actions" aria-label="Links">
+            <li><a class="primary" href="Resume/Shahid-Kamal-Resume.pdf" target="_blank" rel="noopener" data-pdf>Resume (PDF)</a></li>
+            <li><a href="mailto:contact@shahidkamal.dev">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/shahidkamal-ml" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/shahidkamal-ml" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://scholar.google.com/citations?user=z_ZZoiwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
         </ul>
     </div>
 </section>
 
-<div class="wrap"><div class="ticks" aria-hidden="true"></div></div>
-
-<!-- ================= ABOUT ================= -->
-<section class="about" id="about" aria-label="About">
-    <div class="wrap about-grid">
-        <p>I'm a graduate student at <strong>Northeastern University</strong>, doing research under <strong>Prof. Sarah Ostadabbas</strong> in the <a href="https://ostadabbas.sites.northeastern.edu" target="_blank" rel="noopener">Augmented Cognition Laboratory (ACLab)</a>. The lab specializes in motion-centric video understanding, because motion captures causality, intent and dynamics that static frames cannot.</p>
-        <p>Previously I was an <strong>AI Engineer Intern</strong> at <a href="https://checkitanalytics.com" target="_blank" rel="noopener">Checkit Analytics</a>, building RAG pipelines and fine-tuning open-source models for production financial analytics. I'm most interested in problems that need the full ML lifecycle: data, experimentation, evaluation, deployment and monitoring.</p>
-    </div>
-</section>
-
-<!-- ================= SELECTED WORK ================= -->
-<section class="sec" id="projects" aria-labelledby="h-work">
-    <div class="wrap">
-        <header class="sec-head">
-            <span class="idx" aria-hidden="true">f.001</span>
-            <h2 id="h-work">Selected work</h2>
-            <p>Research first, then projects.</p>
-        </header>
-
-        <article class="card feature tagged" data-tag="video-llm" id="motionblind">
-            <div>
-                <p class="kicker"><b>Research</b> · ACLab · Jul–Sep 2026</p>
-                <h3>MotionBlind</h3>
-                <p class="what">A contrastive benchmark that tests whether video-LLMs truly understand motion.</p>
-                <ul class="out">
-                    <li><strong>82 self-recorded clips and 240 Q&amp;A items</strong> that differ only in speed, magnitude or direction.</li>
-                    <li><strong>170+ evaluation configurations</strong> across 8 video-language models, 4 frame selectors and 5 frame budgets.</li>
-                    <li>Open models sit at the <strong>6.25% chance floor</strong> on motion despite 58–70% on standard video QA.</li>
-                </ul>
-                <ul class="tags" aria-label="Topics">
-                    <li>Video understanding</li><li>Video-LLMs</li><li>Benchmarking</li><li>Evaluation</li>
-                </ul>
-                <p class="links">
-                    <a href="https://arxiv.org/abs/2609.09528" target="_blank" rel="noopener">Paper (arXiv)</a>
-                    <a href="https://ostadabbas.github.io/motionblind.github.io/" target="_blank" rel="noopener">Project page</a>
-                    <a href="https://github.com/ostadabbas/MotionBlind" target="_blank" rel="noopener">Code</a>
-                    <a href="https://huggingface.co/datasets/augmentedcognitionlab/MotionBlind" target="_blank" rel="noopener">Dataset</a>
-                </p>
-            </div>
-            <div>
-                <div class="media">
-                    <picture><source type="image/webp" srcset="Images/opt/motionblind-480.webp 480w, Images/opt/motionblind-896.webp 896w" sizes="(max-width: 960px) calc(100vw - 72px), 36vw"><img src="Images/opt/motionblind-896.jpg" srcset="Images/opt/motionblind-480.jpg 480w, Images/opt/motionblind-896.jpg 896w" sizes="(max-width: 960px) calc(100vw - 72px), 36vw" alt="" width="896" height="684" loading="lazy" decoding="async"></picture>
-                    <video class="over" data-preview src="Images/motionblind-preview.mp4" width="896" height="684"
-                           loop muted playsinline preload="none"
-                           aria-label="Grid of MotionBlind benchmark clips playing, labelled 82 clips and 240 questions"></video>
-                    <button type="button" class="ghost-btn">Play preview</button>
-                </div>
-            </div>
-        </article>
-
-        <article class="card feature beyond tagged" data-tag="dataset" id="beyond">
-            <div>
-                <p class="kicker"><b>Research</b> · Northeastern ACLab · Jul–Nov 2026</p>
-                <h3>BEYOND</h3>
-                <p class="what">A multimodal dataset and benchmark testing seven layers of human-interaction understanding beyond action recognition: anticipating, noticing and correcting mistakes in two-person tasks.</p>
-                <p class="idea">Recognizing an action doesn't reveal a person's intention, whether the action fits the task, what it causes, or how others respond. BEYOND connects seven layers of interaction and calls the relationships among them the <strong>interaction chain</strong>.</p>
-                <p class="side-title">My part</p>
-                <ul class="out">
-                    <li>Assembled the egocentric + exocentric capture setup and recorded <strong>86 two-person sessions</strong> (13.84 interaction hours, 67.2 view-hours).</li>
-                    <li>Deployed and monitored the human-auditing server behind <strong>31,126 audited annotations</strong> across 8 label types.</li>
-                    <li>Developed the benchmark and evaluation pipeline for 4 tasks and <strong>evaluated 12 models</strong>.</li>
-                    <li>Co-wrote the paper.</li>
-                </ul>
-                <ul class="tags" aria-label="Topics">
-                    <li>Egocentric + exocentric video</li><li>Multimodal dataset</li><li>Benchmark design</li><li>Evaluation pipeline</li>
-                </ul>
-                <p class="note">CVPR 2027 submission, under review. 3rd of 22 authors.</p>
-            </div>
-            <div>
-                <p class="side-title">The interaction chain: seven layers</p>
-                <ol class="chain">
-                    <li>Intention evidence</li><li>Motor activity</li><li>Physical interaction</li><li>Object-state change</li><li>Procedural outcome</li><li class="partner">Feedback</li><li class="partner">Correction</li>
-                </ol>
-                <p class="fine">Informed by Norman's seven-stage model of action. Feedback and correction are treated as an interpersonal process, completed by a co-present partner.</p>
-
-                <details class="fold eg" data-collapse open>
-                    <summary>Example: a monitor stand</summary>
-                    <div class="fold-body">
-                        <p class="fine" style="margin-top:0">Two people are disassembling a monitor stand.</p>
-                        <ol class="tl" style="margin-top:10px">
-                            <li><b>Person</b>Turns the mount screws with the wrong tool.</li>
-                            <li class="partner"><b>Partner · a few seconds later</b>Suggests a smaller wrench and points to the hex key.</li>
-                            <li><b>Person</b>Switches tools and carries on.</li>
-                        </ol>
-                        <p class="fine">An action-recognition model may label this "turning a screw" yet miss that the tool is wrong, why the partner steps in, or whether the correction worked.</p>
-                    </div>
-                </details>
-            </div>
-            <div class="stats stats-4 span">
-                <div><b>86</b><span>two-person sessions</span></div>
-                <div><b>67.2</b><span>view-hours</span></div>
-                <div><b>31,126</b><span>audited annotations</span></div>
-                <div><b>12</b><span>models evaluated</span></div>
-            </div>
-            <details class="fold span" data-collapse open>
-                <summary>Data streams and benchmark tasks</summary>
-                <div class="fold-body fold-grid">
-                    <div>
-                        <p class="side-title">Data: synchronized streams</p>
-                        <ul class="tracks">
-                            <li>Ego video</li><li>Exo video</li><li>Audio</li><li>Gaze</li><li>Motion (IMU)</li><li>Wrist sEMG</li>
-                        </ul>
-                        <p class="fine">Annotations are temporally aligned and participant-attributed on a shared 30-fps timeline. The seven layers map many-to-many onto the 8 annotation types.</p>
-                    </div>
-                    <div>
-                        <p class="side-title">Benchmark: BEYOND-MISTAKE, four tasks</p>
-                        <ol class="steps">
-                            <li>Mistake anticipation</li><li>Early detection</li><li>First-response identification</li><li>Correction completion</li>
-                        </ol>
-                        <p class="fine">12 models evaluated across the four tasks.</p>
-                    </div>
-                </div>
-            </details>
-        </article>
-
-        <div class="grid2">
-            <article class="card proj tagged" data-tag="healthcare-ai">
-                <div class="media"><picture><source type="image/webp" srcset="Images/opt/lablens-480.webp 480w, Images/opt/lablens-960.webp 960w, Images/opt/lablens-1440.webp 1440w" sizes="(max-width: 720px) calc(100vw - 66px), (max-width: 1199px) 46vw, 30vw"><img src="Images/opt/lablens-960.jpg" srcset="Images/opt/lablens-480.jpg 480w, Images/opt/lablens-960.jpg 960w, Images/opt/lablens-1440.jpg 1440w" sizes="(max-width: 720px) calc(100vw - 66px), (max-width: 1199px) 46vw, 30vw" alt="Lab Lens web app: a chat assistant that explains medical lab reports in plain language" width="960" height="586" loading="lazy" decoding="async"></picture></div>
-                <p class="kicker"><b>Project</b> · Northeastern · Healthcare AI + MLOps · Sep–Dec 2025</p>
-                <h3>Lab Lens</h3>
-                <p class="what">Healthcare AI platform built on 5,000+ MIMIC-III discharge summaries that helps patients understand their results: plain-language summaries, chest X-ray analysis and risk scores.</p>
-                <ul class="out">
-                    <li>RAG Q&amp;A with BioBERT embeddings, FAISS search and cited sources, answering in <strong>2–5 seconds</strong> per question.</li>
-                    <li>Single-patient mode cut memory from 2–4 GB to <strong>under 100 MB</strong>.</li>
-                    <li>CI/CD to Google Cloud Run with automatic rollback, inference and drift monitoring, and automated bias checks (gender gap not significant, p=0.21).</li>
-                </ul>
-                <ul class="tags" aria-label="Topics"><li>Healthcare AI</li><li>MLOps</li><li>RAG</li><li>Computer vision</li></ul>
-                <p class="links">
-                    <a href="https://github.com/shahidkamal-ml/lab-lens" target="_blank" rel="noopener">Code (GitHub)</a>
-                    <a href="https://www.youtube.com/watch?v=twwCCbw_7LU" target="_blank" rel="noopener">Demo video</a>
-                </p>
-            </article>
-
-            <article class="card proj tagged" data-tag="medical-imaging">
-                <div class="media"><picture><source type="image/webp" srcset="Images/opt/cxr-2024-480.webp 480w, Images/opt/cxr-2024-896.webp 896w" sizes="(max-width: 720px) calc(100vw - 66px), (max-width: 1199px) 46vw, 30vw"><img src="Images/opt/cxr-2024-896.jpg" srcset="Images/opt/cxr-2024-480.jpg 480w, Images/opt/cxr-2024-896.jpg 896w" sizes="(max-width: 720px) calc(100vw - 66px), (max-width: 1199px) 46vw, 30vw" alt="Example chest X-ray images from the COVID-19, non-COVID and normal classes" width="896" height="684" loading="lazy" decoding="async"></picture></div>
-                <p class="kicker"><b>Research</b> · Medical imaging</p>
-                <h3>COVID-19 CXR Detection</h3>
-                <p class="what">Custom CNN that classifies COVID-19 from chest X-rays, compressed for edge deployment.</p>
-                <ul class="out">
-                    <li><strong>97.2% accuracy</strong> in COVID-19 classification from chest X-rays.</li>
-                    <li>Model compression for edge deployment with clinical-level detection metrics.</li>
-                    <li>Published as two peer-reviewed papers (ICBSII 2024; Taylor &amp; Francis / CRC Press 2023).</li>
-                </ul>
-                <ul class="tags" aria-label="Topics"><li>Deep learning</li><li>CNN</li><li>Edge AI</li><li>Medical imaging</li></ul>
-                <p class="links">
-                    <a href="Publications/edge-devices-covid-cxr-2024.pdf" target="_blank" rel="noopener">2024 paper (PDF)</a>
-                    <a href="Publications/comparative-analysis-covid-cxr-2023.pdf" target="_blank" rel="noopener">2023 paper (PDF)</a>
-                    <a class="int" href="blog/covid-cxr-detection.html">Write-up</a>
-                </p>
-            </article>
-
-            <article class="card proj tagged" data-tag="computer-vision">
-                <div class="stat-tile" aria-hidden="true"><b>58.19%</b><span>test accuracy · 7 expressions · FER2013</span></div>
-                <p class="kicker"><b>Project</b> · Course project · Jan–Apr 2025</p>
-                <h3>Contrast-Enhanced Emotion Recognition</h3>
-                <p class="what">Facial emotion recognition across 7 expressions on FER2013, comparing a custom CNN with ResNet-18.</p>
-                <ul class="out">
-                    <li>CLAHE contrast-enhancement pipeline to improve robustness on low-contrast images.</li>
-                    <li>Evaluated baseline vs. enhanced preprocessing.</li>
-                    <li><strong>58.19% test accuracy</strong> with the custom CNN.</li>
-                </ul>
-                <ul class="tags" aria-label="Topics"><li>Computer vision</li><li>CNN</li><li>ResNet</li><li>Image preprocessing</li></ul>
-                <p class="links"><a href="https://github.com/shahidkamal-ml/contrast-enhanced-emotion-recognition" target="_blank" rel="noopener">Code (GitHub)</a></p>
-            </article>
-        </div>
-    </div>
-</section>
-
-<!-- ================= EXPERIENCE ================= -->
 <section class="sec" id="experience" aria-labelledby="h-xp">
     <div class="wrap">
-        <header class="sec-head">
-            <span class="idx" aria-hidden="true">f.002</span>
-            <h2 id="h-xp">Experience</h2>
-        </header>
-        <ol class="xp">
+        <h2 id="h-xp">Experience</h2>
+        <ol class="entries">
             <li>
-                <p class="when">Jul 2026 – Present</p>
-                <div>
-                    <h3>Video-understanding research</h3>
-                    <p class="org"><a href="https://ostadabbas.sites.northeastern.edu" target="_blank" rel="noopener">Augmented Cognition Lab (ACLab)</a>, Northeastern University · with Prof. Sarah Ostadabbas</p>
-                    <ul class="out">
-                        <li><a href="#beyond">BEYOND</a>: capture setup, 86 recorded sessions, the auditing server behind 31,126 annotations, and the benchmark pipeline for 4 tasks and 12 models.</li>
-                        <li><a href="#motionblind">MotionBlind</a>: contrastive motion benchmark for video-LLMs, 170+ evaluation configurations across 8 models.</li>
-                    </ul>
-                </div>
+                <div class="row"><h3>Augmented Cognition Lab (ACLab), Northeastern University <span>Video-understanding research</span></h3><p class="when">Jul 2026 – Present</p></div>
+                <p>Benchmarks and datasets for video understanding with Prof. Sarah Ostadabbas, including BEYOND and MotionBlind below.</p>
             </li>
             <li>
-                <p class="when">Jan 2026 – Aug 2026</p>
-                <div>
-                    <h3>AI Engineer Intern</h3>
-                    <p class="org"><a href="https://checkitanalytics.com" target="_blank" rel="noopener">Checkit Analytics</a> · San Diego, California, USA</p>
-                    <ul class="out">
-                        <li>Fine-tuned the open-weight Qwen3-4B model and deployed it as the company's in-house backbone LLM, replacing paid external LLM APIs and eliminating those costs.</li>
-                        <li>Built the earnings-call and SEC-filing RAG chatbot in Checkit's Smart News app: transcripts and filings embedded into pgvector on AWS RDS, so each answer is grounded in retrieved passages.</li>
-                        <li>Created Rumor Check, which verifies market rumors by dual-LLM cross-validation (Perplexity and Gemini), with earnings-call evidence to break ties; deployed on AWS.</li>
-                    </ul>
-                </div>
+                <div class="row"><h3>Checkit Analytics <span>AI Engineer Intern</span></h3><p class="when">Jan 2026 – Aug 2026</p></div>
+                <p>Fine-tuned Qwen3-4B and deployed it as the company's in-house backbone LLM, replacing paid APIs; built a RAG chatbot over earnings calls and SEC filings.</p>
             </li>
             <li>
-                <p class="when">Sep 2025 – Dec 2025</p>
-                <div>
-                    <h3>Graduate Teaching Assistant</h3>
-                    <p class="org">Northeastern University · Boston, MA</p>
-                    <ul class="out">
-                        <li>TA for MKTG 6200: Creating and Sustaining Customer Markets (Fall 2025).</li>
-                        <li>Graded assignments, facilitated student discussions, and held office hours.</li>
-                    </ul>
-                </div>
+                <div class="row"><h3>Centre of Advanced Research in Electrified Transportation, Aligarh <span>Research Intern</span></h3><p class="when">Dec 2022 – Feb 2023</p></div>
+                <p>Machine learning for an EV battery management system: charging efficiency up 7%, energy lost during charging down 10%.</p>
             </li>
             <li>
-                <p class="when">Dec 2022 – Feb 2023</p>
-                <div>
-                    <h3>Research Intern</h3>
-                    <p class="org">Centre of Advanced Research in Electrified Transportation · Aligarh, India</p>
-                    <ul class="out">
-                        <li>Optimized an EV battery management system with machine learning (Random Forest, LSTM), improving charging efficiency by 7% and reducing energy lost during charging by 10%.</li>
-                    </ul>
-                </div>
-            </li>
-            <li>
-                <p class="when">Jun 2022 – Jul 2022</p>
-                <div>
-                    <h3>Research Intern</h3>
-                    <p class="org">Indian Institute of Information Technology · Allahabad, India</p>
-                    <ul class="out">
-                        <li>Researched dynamic routing in capsule neural networks and presented findings at a research seminar.</li>
-                        <li>Designed inception_efficientcaps, a hybrid Inception + EfficientCaps routing architecture.</li>
-                    </ul>
-                </div>
+                <div class="row"><h3>Indian Institute of Information Technology, Allahabad <span>Research Intern</span></h3><p class="when">Jun 2022 – Jul 2022</p></div>
+                <p>Dynamic routing in capsule networks; designed inception_efficientcaps, a hybrid Inception and EfficientCaps architecture.</p>
             </li>
         </ol>
-
-        <div class="bg-grid">
-            <section class="card panel" aria-labelledby="h-edu">
-                <h3 id="h-edu">Education</h3>
-                <ul class="edu">
-                    <li>
-                        <b>MS, Electrical and Computer Engineering (Computer Vision and Machine Learning)</b>
-                        <span>Northeastern University · GPA 3.8/4.0</span>
-                        <span class="when">Sep 2024 – Dec 2026 (expected)</span>
-                    </li>
-                    <li>
-                        <b>BE, Electrical Engineering</b>
-                        <span>Aligarh Muslim University, Aligarh, India · GPA 8.98/10</span>
-                        <span class="when">2019 – 2023</span>
-                    </li>
-                </ul>
-            </section>
-            <section class="card panel" aria-labelledby="h-skills">
-                <h3 id="h-skills">Skills</h3>
-                <dl class="skills">
-                    <div><dt>Languages</dt><dd>Python, C, C++, SQL, MATLAB</dd></div>
-                    <div><dt>ML</dt><dd>PyTorch, TensorFlow, Keras, scikit-learn, NumPy, Pandas</dd></div>
-                    <div><dt>LLMs &amp; eval</dt><dd>RAG, LLM fine-tuning, LLM-as-Judge evaluation, benchmark design</dd></div>
-                    <div><dt>Robotics</dt><dd>ROS 2, SLAM, robotic perception, sensor fusion, Kalman filter</dd></div>
-                    <div><dt>Infrastructure</dt><dd>Git, Docker, Kubernetes, AWS, GCP, CI/CD, MLOps</dd></div>
-                </dl>
-            </section>
-        </div>
     </div>
 </section>
 
-<!-- ================= PUBLICATIONS ================= -->
+<section class="sec" id="projects" aria-labelledby="h-work">
+    <div class="wrap">
+        <h2 id="h-work">Research and projects</h2>
+        <ol class="entries">
+            <li id="beyond">
+                <div class="row"><h3>BEYOND <span>ACLab, CVPR 2027 submission</span></h3><p class="when">Jul 2026 – Nov 2026</p></div>
+                <p>A multimodal dataset and benchmark for seven layers of human-interaction understanding beyond action recognition, such as anticipating, noticing and correcting mistakes in two-person tasks. I assembled the egocentric and exocentric capture setup, recorded 86 two-person sessions, and developed the benchmark and evaluation pipeline for 4 tasks and 12 models.</p>
+            </li>
+            <li id="motionblind">
+                <div class="row"><h3>MotionBlind <span>ACLab, arXiv preprint</span></h3><p class="when">Jul 2026 – Sep 2026</p></div>
+                <p>A contrastive benchmark of 82 self-recorded clips and 240 questions that differ only in speed, magnitude or direction. Across 170+ configurations of 8 video-language models, open models sit at the 6.25% chance floor on motion, despite 58–70% on standard video QA.</p>
+                <p class="links"><a href="https://arxiv.org/abs/2609.09528" target="_blank" rel="noopener">Paper</a><a href="https://ostadabbas.github.io/motionblind.github.io/" target="_blank" rel="noopener">Project page</a><a href="https://github.com/ostadabbas/MotionBlind" target="_blank" rel="noopener">Code</a></p>
+            </li>
+            <li id="lablens">
+                <div class="row"><h3>Lab Lens <span>Northeastern, healthcare AI and MLOps project</span></h3><p class="when">Sep 2025 – Dec 2025</p></div>
+                <p>A platform built on 5,000+ MIMIC-III discharge summaries that helps patients understand their results, with RAG answers that cite their sources. Deployed to Google Cloud Run with CI/CD, automatic rollback, drift monitoring and bias checks.</p>
+                <p class="links"><a href="https://github.com/shahidkamal-ml/lab-lens" target="_blank" rel="noopener">Code</a><a href="https://www.youtube.com/watch?v=twwCCbw_7LU" target="_blank" rel="noopener">Demo video</a></p>
+            </li>
+        </ol>
+    </div>
+</section>
+
 <section class="sec" id="publications" aria-labelledby="h-pubs">
     <div class="wrap">
-        <header class="sec-head">
-            <span class="idx" aria-hidden="true">f.003</span>
-            <h2 id="h-pubs">Publications</h2>
-        </header>
-        <ol class="pubs">
+        <h2 id="h-pubs">Publications</h2>
+        <ol class="entries pubs">
             <li>
-                <div class="thumb blank" aria-hidden="true">Under review</div>
-                <div>
-                    <span class="badge">CVPR 2027 submission · under review</span>
-                    <h3>BEYOND: A Dataset for Seven Layers of Human Interaction Understanding beyond Action Recognition</h3>
-                    <p>B. Galoaa, O. Fritsche, <strong>S. Kamal</strong>, et al. (22 authors)</p>
-                </div>
+                <h3>BEYOND: A Dataset for Seven Layers of Human Interaction Understanding beyond Action Recognition</h3>
+                <p>B. Galoaa, O. Fritsche, <b>S. Kamal</b>, et al. Under review at CVPR 2027.</p>
             </li>
             <li>
-                <a class="thumb" href="https://ostadabbas.github.io/motionblind.github.io/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="Images/opt/motionblind-320.webp 320w, Images/opt/motionblind-480.webp 480w" sizes="(max-width: 720px) 92px, 190px"><img src="Images/opt/motionblind-320.jpg" srcset="Images/opt/motionblind-320.jpg 320w, Images/opt/motionblind-480.jpg 480w" sizes="(max-width: 720px) 92px, 190px" alt="" width="480" height="366" loading="lazy" decoding="async"></picture></a>
-                <div>
-                    <h3><a href="https://arxiv.org/abs/2609.09528" target="_blank" rel="noopener">MotionBlind: Probing the Illusion of Motion Understanding in Video-LLMs</a></h3>
-                    <p>D. Bhatia, B. Galoaa, O. Fritsche, <strong>S. Kamal</strong>, M. O. Abdul Salam, U. Saleem, O. Rastogi, F. Felix Chettiar, N. Erdogmus, S. Ostadabbas</p>
-                    <p><em>arXiv preprint</em> arXiv:2609.09528, 2026.</p>
-                    <p class="links">
-                        <a href="https://arxiv.org/pdf/2609.09528" target="_blank" rel="noopener">PDF</a>
-                        <a href="https://ostadabbas.github.io/motionblind.github.io/" target="_blank" rel="noopener">Project</a>
-                        <a href="https://github.com/ostadabbas/MotionBlind" target="_blank" rel="noopener">Code</a>
-                        <a href="https://huggingface.co/datasets/augmentedcognitionlab/MotionBlind" target="_blank" rel="noopener">Dataset</a>
-                    </p>
-                </div>
+                <h3><a href="https://arxiv.org/abs/2609.09528" target="_blank" rel="noopener">MotionBlind: Probing the Illusion of Motion Understanding in Video-LLMs</a></h3>
+                <p>D. Bhatia, B. Galoaa, O. Fritsche, <b>S. Kamal</b>, et al. arXiv:2609.09528, 2026.</p>
             </li>
             <li>
-                <a class="thumb" href="Publications/edge-devices-covid-cxr-2024.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="Images/opt/cxr-2024-320.webp 320w, Images/opt/cxr-2024-480.webp 480w" sizes="(max-width: 720px) 92px, 190px"><img src="Images/opt/cxr-2024-320.jpg" srcset="Images/opt/cxr-2024-320.jpg 320w, Images/opt/cxr-2024-480.jpg 480w" sizes="(max-width: 720px) 92px, 190px" alt="" width="480" height="366" loading="lazy" decoding="async"></picture></a>
-                <div>
-                    <h3><a href="Publications/edge-devices-covid-cxr-2024.pdf" target="_blank" rel="noopener">Deep Learning Model for Edge Devices for COVID-19 Detection from CXR Images</a></h3>
-                    <p>U. Farooq, <strong>S. Kamal</strong>, M. Sarfraz</p>
-                    <p><em>ICBSII</em> 2024, Chennai, India.</p>
-                    <p class="links"><a href="Publications/edge-devices-covid-cxr-2024.pdf" target="_blank" rel="noopener">PDF</a></p>
-                </div>
+                <h3><a href="Publications/edge-devices-covid-cxr-2024.pdf" target="_blank" rel="noopener">Deep Learning Model for Edge Devices for COVID-19 Detection from CXR Images</a></h3>
+                <p>U. Farooq, <b>S. Kamal</b>, M. Sarfraz. ICBSII, 2024.</p>
             </li>
             <li>
-                <a class="thumb" href="Publications/comparative-analysis-covid-cxr-2023.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="Images/opt/cxr-2023-320.webp 320w, Images/opt/cxr-2023-480.webp 480w" sizes="(max-width: 720px) 92px, 190px"><img src="Images/opt/cxr-2023-320.jpg" srcset="Images/opt/cxr-2023-320.jpg 320w, Images/opt/cxr-2023-480.jpg 480w" sizes="(max-width: 720px) 92px, 190px" alt="" width="480" height="366" loading="lazy" decoding="async"></picture></a>
-                <div>
-                    <h3><a href="Publications/comparative-analysis-covid-cxr-2023.pdf" target="_blank" rel="noopener">Comparative Analysis of Deep Learning Techniques for Fast Detection of COVID-19 Using CXR Images</a></h3>
-                    <p><strong>S. Kamal</strong>, M. Sarfraz, S. Fatma, I. Al Fatma, S. Parween, M. Al Maathidi</p>
-                    <p><em>Advances in Computational Intelligence and its Applications</em> 2023, Taylor &amp; Francis / CRC Press.</p>
-                    <p class="links"><a href="Publications/comparative-analysis-covid-cxr-2023.pdf" target="_blank" rel="noopener">PDF</a></p>
-                </div>
+                <h3><a href="Publications/comparative-analysis-covid-cxr-2023.pdf" target="_blank" rel="noopener">Comparative Analysis of Deep Learning Techniques for Fast Detection of COVID-19 Using CXR Images</a></h3>
+                <p><b>S. Kamal</b>, M. Sarfraz, et al. Taylor &amp; Francis / CRC Press, 2023.</p>
             </li>
         </ol>
-        <p class="note">Full list on <a href="https://scholar.google.com/citations?user=z_ZZoiwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
     </div>
 </section>
 
-<!-- ================= WRITING ================= -->
-<section class="sec" id="blog" aria-labelledby="h-blog">
+<section class="sec" id="education" aria-labelledby="h-edu">
     <div class="wrap">
-        <header class="sec-head">
-            <span class="idx" aria-hidden="true">f.004</span>
-            <h2 id="h-blog">Writing</h2>
-        </header>
-        <ul class="posts">
-            <li><a class="card tagged" data-tag="llms" href="blog/rag-pipelines.html">
-                <p class="kicker"><b>LLMs</b> · Feb 2026</p>
-                <h3>Building Production RAG Pipelines: Lessons from the Trenches</h3>
-                <p>What I learned deploying retrieval-augmented generation at scale — chunking strategies, embedding models, and the hard trade-offs nobody talks about.</p>
-            </a></li>
-            <li><a class="card tagged" data-tag="deep-learning" href="blog/fine-tuning-llms.html">
-                <p class="kicker"><b>Deep Learning</b> · Jan 2026</p>
-                <h3>Fine-Tuning Qwen3-4B: A Practical Guide to In-House LLMs</h3>
-                <p>How we replaced expensive API calls with a fine-tuned open-source model — data prep, training loops, and deployment on AWS.</p>
-            </a></li>
-            <li><a class="card tagged" data-tag="robotics" href="blog/ros2-slam.html">
-                <p class="kicker"><b>Robotics</b> · Dec 2025</p>
-                <h3>SLAM with ROS 2: Mapping the Unknown with LiDAR</h3>
-                <p>An end-to-end walkthrough of implementing SLAM on a mobile robot — from sensor fusion with Kalman filters to real-time map building.</p>
-            </a></li>
-            <li><a class="card tagged" data-tag="medical-ai" href="blog/covid-cxr-detection.html">
-                <p class="kicker"><b>Medical AI</b> · 2023 &amp; 2024</p>
-                <h3>Detecting COVID-19 from Chest X-rays: Deep Learning for Edge Devices</h3>
-                <p>How I designed a custom CNN achieving 97.2% accuracy on CXR classification, compressed it for edge deployment, and presented findings at two international conferences.</p>
-            </a></li>
-        </ul>
+        <h2 id="h-edu">Education</h2>
+        <ol class="entries">
+            <li><div class="row"><h3>Northeastern University <span>MS, Electrical and Computer Engineering (Computer Vision and Machine Learning), GPA 3.8/4.0</span></h3><p class="when">Sep 2024 – Dec 2026 (expected)</p></div></li>
+            <li><div class="row"><h3>Aligarh Muslim University <span>BE, Electrical Engineering, GPA 8.98/10</span></h3><p class="when">2019 – 2023</p></div></li>
+        </ol>
     </div>
 </section>
 
-<!-- ================= CONTACT ================= -->
 <section class="sec" id="contact" aria-labelledby="h-contact">
     <div class="wrap">
-        <div class="card contact">
-            <div>
-                <h2 id="h-contact">Hiring for ML, AI or computer vision? Let's talk.</h2>
-                <p>Open to full-time ML / AI / computer-vision roles, research collaborations, and robotics projects. I graduate in Dec 2026 and am based in Boston, MA.</p>
-                <ul class="mails">
-                    <li><a class="mail" href="mailto:contact@shahidkamal.dev">contact@shahidkamal.dev</a></li>
-                    <li><a class="mail" href="mailto:kamal.sh@northeastern.edu">kamal.sh@northeastern.edu</a> <span class="mail-k">Northeastern</span></li>
-                </ul>
-            </div>
-            <div class="cta">
-                <a class="btn btn-primary" href="Resume/Shahid-Kamal-Resume.pdf" target="_blank" rel="noopener" data-pdf>Resume (PDF)</a>
-                <a class="btn btn-book" href="mailto:contact@shahidkamal.dev?subject=Meeting%20with%20Shahid" data-skm-book><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12" rx="2"/><path d="M3 8.5h14M7 2.5v4M13 2.5v4"/></svg>Book a meeting</a>
-                <a class="btn" href="mailto:contact@shahidkamal.dev">Email</a>
-                <a class="btn" href="https://www.linkedin.com/in/shahidkamal-ml" target="_blank" rel="noopener">LinkedIn</a>
-                <a class="btn" href="https://github.com/shahidkamal-ml" target="_blank" rel="noopener">GitHub</a>
-                <a class="btn" href="https://scholar.google.com/citations?user=z_ZZoiwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-            </div>
-        </div>
+        <h2 id="h-contact">Contact</h2>
+        <p>Email me at <a href="mailto:contact@shahidkamal.dev">contact@shahidkamal.dev</a> or <a href="mailto:kamal.sh@northeastern.edu">kamal.sh@northeastern.edu</a> (Northeastern), or <a href="mailto:contact@shahidkamal.dev?subject=Meeting%20with%20Shahid" data-skm-book>book a meeting</a>.</p>
     </div>
 </section>
 
 </main>
 
-<footer class="site-footer">
+<footer class="site-foot">
     <div class="wrap">
-        <span>© 2026 Shahid Kamal · <a href="privacy.html">Privacy</a></span>
-        <a href="#top">Back to top</a>
+        <div class="foot-in">
+            <p>© 2026 Shahid Kamal</p>
+            <p><a href="blog/">Writing</a><a href="privacy.html">Privacy</a></p>
+        </div>
     </div>
 </footer>
 
-<script src="assets/site.js?v=202611211200" defer></script>
-<script src="assets/chat.js?v=202611292300" defer data-endpoint="https://sk-mark-i.sk-mark-i.workers.dev/chat"></script>
+<script src="assets/site.js?v=202611301600" defer></script>
+<script src="assets/chat.js?v=202611301600" defer data-endpoint="https://sk-mark-i.sk-mark-i.workers.dev/chat"></script>
 </body>
 </html>

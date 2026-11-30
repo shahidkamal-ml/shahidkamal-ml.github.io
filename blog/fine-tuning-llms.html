@@ -8,28 +8,20 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <meta name="author" content="Shahid Kamal">
     <link rel="canonical" href="https://shahidkamal.dev/blog/fine-tuning-llms.html">
-    <meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0c0e11" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#131416" media="(prefers-color-scheme: dark)">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315171c'/%3E%3Ccircle cx='7' cy='21' r='2.6' fill='%234a9dff' opacity='.35'/%3E%3Ccircle cx='14' cy='13' r='3' fill='%234a9dff' opacity='.65'/%3E%3Ccircle cx='23' cy='11' r='4.2' fill='%234a9dff'/%3E%3C/svg%3E">
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/site.css?v=202611212030">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/site.css?v=202611301600">
 </head>
 <body>
 
-<div class="grid-bg"></div>
-
-<nav>
-    <a href="../index.html" class="nav-logo">
-        <div class="nav-logo-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-        </div>
-        Shahid Kamal
-    </a>
-    <a href="../index.html#blog" class="nav-back">
-        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
-        Back to Blog
-    </a>
-</nav>
+<header class="site-head">
+    <div class="wrap">
+        <a class="brand" href="../">Shahid Kamal</a>
+        <nav aria-label="Site"><ul><li><a href="./">All writing</a></li></ul></nav>
+    </div>
+</header>
 
 <header class="blog-hero">
     <div class="blog-meta">
@@ -258,14 +250,20 @@ merged.save_pretrained("./qwen3-4b-financial-merged")</code></pre>
         <div class="author-avatar">SK</div>
         <div class="author-info">
             <h4>Shahid Kamal</h4>
-            <p>ML Engineer & Researcher · MS ECE @ Northeastern University</p>
+            <p>ML / AI Engineer &amp; Researcher · MS ECE, Northeastern University</p>
         </div>
     </div>
 </div>
 
-<footer>
-    © 2026 Shahid Kamal · <a href="../index.html">Back to Portfolio</a>
+<footer class="site-foot">
+    <div class="wrap">
+        <div class="foot-in">
+            <p>© 2026 Shahid Kamal</p>
+            <p><a href="../">Home</a><a href="./">Writing</a><a href="../privacy.html">Privacy</a></p>
+        </div>
+    </div>
 </footer>
 
+<script src="../assets/site.js?v=202611301600" defer></script>
 </body>
 </html>

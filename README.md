@@ -12,19 +12,21 @@ Personal portfolio website showcasing my work in machine learning, computer visi
 
 ### Sections
 
-- **Hero / About** — Who I am, what I'm looking for, and how to reach me
-- **Selected work** — Research and projects
-- **Experience** — Professional and research roles, education, skills
-- **Publications** — Research papers
-- **Writing** — Technical posts on LLMs, RAG, and robotics
-- **Contact** — Get in touch
+- **Intro** — who I am, what I'm looking for, and links (resume, email, LinkedIn, GitHub, Scholar)
+- **Experience** — research and industry roles
+- **Research and projects** — BEYOND, MotionBlind, Lab Lens
+- **Publications** — papers
+- **Education** and **Contact**
+- **Writing** — technical posts, linked from the footer (`blog/`)
 
 ### Structure
 
-- `index.html` — the single-page site
-- `assets/site.css` — shared styles for the home page and blog posts (light and dark)
-- `assets/site.js` — the hero motion illustration and lazy video previews
-- `blog/` — blog posts
+- `index.html` — the home page
+- `blog/` — the writing index and posts
+- `privacy.html` — privacy policy for the site assistant
+- `assets/site.css` — one stylesheet for every page (light and dark)
+- `assets/site.js` — opens links in the same tab on touch devices
+- `assets/chat.js` — the site assistant, Shahid's PA
 - `Images/`, `Publications/`, `Resume/`, `Docs/` — static files
 
 ### Blog Posts
