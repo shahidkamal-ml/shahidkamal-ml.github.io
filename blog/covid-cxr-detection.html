@@ -30,7 +30,7 @@
         <span class="blog-read-time">· 15 min read</span>
     </div>
     <h1>Detecting COVID-19 from Chest X-rays: Building a Deep Learning Model for Edge Devices</h1>
-    <p class="blog-hero-subtitle">How I designed a custom CNN achieving 97.2% accuracy on CXR classification, compressed it for edge deployment, and presented the findings at two international conferences.</p>
+    <p class="blog-hero-subtitle">How I compared seven deep learning models on 33,920 chest X-rays, then designed a 59,467-parameter CNN that reaches 93.61% accuracy on edge devices, and presented the findings at two international conferences.</p>
 </header>
 
 <div class="blog-cover">
@@ -206,7 +206,7 @@ criterion = nn.CrossEntropyLoss(label_smoothing=0.1)
 
     <h2>5. Results — Comparative Analysis</h2>
 
-    <p>We compared the architectures on our held-out test set using accuracy, precision, recall and F1-score. Our <strong>custom CNN achieved 97.2% accuracy</strong>.</p>
+    <p>We compared the architectures on our held-out test set using accuracy, precision, recall and F1-score. Our <strong>lightweight CNN reached 93.61% accuracy</strong> and the same F1 score on 6,788 held-out X-rays across three classes; in the earlier comparison of seven models, XceptionNet scored highest at 98.86%.</p>
 
     <h2>6. Model Compression for Edge Deployment</h2>
 
